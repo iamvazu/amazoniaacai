@@ -2,7 +2,7 @@
   "name": "amazonia-acai-sf",
   "version": "1.0.0",
   "private": true,
-  "description": "Amazonia Acai SF \u2014 interactive scroll-world single page site",
+  "description": "Amazonia Acai SF — interactive scroll-world single page site",
   "scripts": {
     "stamp": "node scripts/stamp-assets.mjs",
     "predev": "node scripts/stamp-assets.mjs",
@@ -14,6 +14,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "framer-motion": "^11.3.24",
     "next": "14.2.35",
     "react": "^18.3.1",

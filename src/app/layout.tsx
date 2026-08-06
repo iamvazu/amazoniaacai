@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter, Outfit } from 'next/font/google';
 import './globals.css';
 import { BRAND } from '@/data/menuData';
+import { Analytics } from "@vercel/analytics/next";
 
 /* -------------------------------------------------------------------------- */
 /*  Fonts — exposed as CSS variables consumed by tailwind.config.js            */
@@ -109,6 +110,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
 
         {children}
+        <Analytics />
 
         {/* Local business structured data for SF search visibility. */}
         <script
